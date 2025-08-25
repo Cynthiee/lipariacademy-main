@@ -1,0 +1,270 @@
+{% load static %}
+<header class="vs-header vs-header--style2">
+  <!-- Header Element -->
+  <div
+    class="vs-balls vs-balls--style2"
+    data-balls-bottom="50px"
+    data-balls-color="70167E"
+  ></div>
+  <!-- Header Top -->
+  <div class="vs-header__top">
+    <div class="container container--custom">
+      <div
+        class="row align-items-center justify-content-between gy-1 text-center text-lg-start"
+      >
+        <div class="col-lg-auto d-none d-lg-block">
+          <div class="d-flex align-items-center flex-wrap gap-4">
+            <div class="vs-header__info">
+              <i class="fa-solid fa-phone-volume"></i>
+              <span> Phone : <a href="tel:+1333456888">+1 333 456 888</a></span>
+            </div>
+            <div class="vs-header__info">
+              <i class="fa-solid fa-phone-volume"></i>
+              <span class="text-theme-color5">
+                Opening Time :
+                <a href="tel:9:30am-5:30pm">9:30am-5:30pm</a></span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-auto">
+          <div class="social-style">
+            <span class="social-style__label">follow us :</span>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sticky-wrapper">
+    <div class="sticky-active">
+      <div class="container container--custom">
+        <div class="vs-header__box">
+          <div class="row justify-content-between align-items-center">
+            <div class="col-xl-auto col-lg-2 col-auto">
+              <div class="vs-header__logo style2">
+                <a href="{% url 'core:home' %}"
+                  ><img src="{% static "assets/img/logo.svg" %}"
+                  alt="Lipariacademy" class="logo" /></a
+                >
+              </div>
+            </div>
+            <div class="col-xl-auto col-lg-7 col-auto d-none d-lg-block">
+              <nav class="main-menu">
+                <ul>
+                  <!-- Home -->
+                  <li>
+                    <a class="vs-svg-assets" href="{% url 'core:home' %}">
+                      HOME
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="87"
+                        height="31"
+                        viewbox="0 0 87 31"
+                        fill="none"
+                      >
+                        <path
+                          d="M0 4.14031C0 1.87713 1.87602 0.0646902 4.13785 0.142684L83.1379 2.86682C85.2921 2.94111 87 4.70896 87 6.86445V25.0909C87 27.2642 85.2647 29.0399 83.0919 29.0898L4.09193 30.9059C1.84739 30.9575 0 29.1521 0 26.907V4.14031Z"
+                          fill="#70167E"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <!-- About with dropdown -->
+                  <li class="menu-item-has-children">
+                    <a class="vs-svg-assets" href="{% url 'core:about' %}">
+                      About
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="87"
+                        height="31"
+                        viewbox="0 0 87 31"
+                        fill="none"
+                      >
+                        <path
+                          d="M0 4.14031C0 1.87713 1.87602 0.0646902 4.13785 0.142684L83.1379 2.86682C85.2921 2.94111 87 4.70896 87 6.86445V25.0909C87 27.2642 85.2647 29.0399 83.0919 29.0898L4.09193 30.9059C1.84739 30.9575 0 29.1521 0 26.907V4.14031Z"
+                          fill="#70167E"
+                        ></path>
+                      </svg>
+                    </a>
+                    <ul class="sub-menu">
+                      <li><a href="{% url 'core:about' %}">About Us</a></li>
+                      <li>
+                        <a href="{% url 'core:why_choose_us' %}"
+                          >Why Choose Us</a
+                        >
+                      </li>
+                      <li><a href="{% url 'core:team' %}">Teachers</a></li>
+                      <li>
+                        <a href="{% url 'core:team_details' %}"
+                          >Single Teacher</a
+                        >
+                      </li>
+                      <li>
+                        <a href="{% url 'core:service_details' %}"
+                          >Service Details</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+
+                  <!-- Admissions with dropdown -->
+                  <li class="menu-item-has-children">
+                    <a
+                      class="vs-svg-assets"
+                      href="{% url 'accounts:registration' %}"
+                    >
+                      Admissions
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="87"
+                        height="31"
+                        viewbox="0 0 87 31"
+                        fill="none"
+                      >
+                        <path
+                          d="M0 4.14031C0 1.87713 1.87602 0.0646902 4.13785 0.142684L83.1379 2.86682C85.2921 2.94111 87 4.70896 87 6.86445V25.0909C87 27.2642 85.2647 29.0399 83.0919 29.0898L4.09193 30.9059C1.84739 30.9575 0 29.1521 0 26.907V4.14031Z"
+                          fill="#70167E"
+                        ></path>
+                      </svg>
+                    </a>
+                    <ul class="sub-menu">
+                      <li>
+                        <a href="{% url 'accounts:registration' %}"
+                          >Registration</a
+                        >
+                      </li>
+                      <li><a href="{% url 'course:classes' %}">Classes</a></li>
+                      <li>
+                        <a href="{% url 'course:class_details' %}"
+                          >Class Details</a
+                        >
+                      </li>
+                      <li>
+                        <a href="{% url 'accounts:auth' %}">Student Login</a>
+                      </li>
+                      <li>
+                        <a href="{% url 'accounts:myaccount' %}">My Account</a>
+                      </li>
+                    </ul>
+                  </li>
+
+                  <!-- Events with dropdown -->
+                  <li class="menu-item-has-children">
+                    <a class="vs-svg-assets" href="{% url 'events:events' %}">
+                      Events
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="87"
+                        height="31"
+                        viewbox="0 0 87 31"
+                        fill="none"
+                      >
+                        <path
+                          d="M0 4.14031C0 1.87713 1.87602 0.0646902 4.13785 0.142684L83.1379 2.86682C85.2921 2.94111 87 4.70896 87 6.86445V25.0909C87 27.2642 85.2647 29.0399 83.0919 29.0898L4.09193 30.9059C1.84739 30.9575 0 29.1521 0 26.907V4.14031Z"
+                          fill="#70167E"
+                        ></path>
+                      </svg>
+                    </a>
+                    <ul class="sub-menu">
+                      <li><a href="{% url 'events:events' %}">All Events</a></li>
+                      <li>
+                        <a href="{% url 'events:event_details' %}"
+                          >Event Details</a
+                        >
+                      </li>
+                      <li><a href="{% url 'blog:blog' %}">Blog</a></li>
+                      <li>
+                        <a href="{% url 'blog:blog_details' %}">Blog Details</a>
+                      </li>
+                      <li><a href="{% url 'blog:gallery' %}">Gallery</a></li>
+                    </ul>
+                  </li>
+
+                  <!-- Pay Fees with dropdown -->
+                  <li class="menu-item-has-children">
+                    <a class="vs-svg-assets" href="{% url 'shop:checkout' %}">
+                      Pay Fees
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="87"
+                        height="31"
+                        viewbox="0 0 87 31"
+                        fill="none"
+                      >
+                        <path
+                          d="M0 4.14031C0 1.87713 1.87602 0.0646902 4.13785 0.142684L83.1379 2.86682C85.2921 2.94111 87 4.70896 87 6.86445V25.0909C87 27.2642 85.2647 29.0399 83.0919 29.0898L4.09193 30.9059C1.84739 30.9575 0 26.907V4.14031Z"
+                          fill="#70167E"
+                        ></path>
+                      </svg>
+                    </a>
+                    <ul class="sub-menu">
+                      <li><a href="{% url 'shop:shop_right_sidebar' %}">Fee Structure</a></li>
+                      <li>
+                        <a href="{% url 'shop:shop_details' %}">Payment Details</a>
+                      </li>
+                      <li><a href="{% url 'shop:cart' %}">Fee Cart</a></li>
+                      <li><a href="{% url 'shop:checkout' %}">Pay Now</a></li>
+                      <li>
+                        <a href="{% url 'shop:wishlist' %}">Payment History</a>
+                      </li>
+                      <li><a href="{% url 'core:contact' %}">Payment Support</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+            <div class="col-xl-auto col-lg-3 col-auto">
+              <div class="vs-header__action style2">
+                <button class="sideCartToggler d-none d-md-flex">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                  <span>0</span>
+                </button>
+                <div class="d-none d-md-inline-flex align-items-center">
+                  <button class="searchBoxTggler">
+                    <i class="far fa-search"></i>
+                  </button>
+                </div>
+                <div class="d-none d-xxl-inline-flex">
+                  <a href="{% url 'core:contact' %}" class="vs-btn"
+                    ><span class="vs-btn__border"></span>Contact Us</a
+                  >
+                </div>
+                <div class="d-none d-lg-inline-flex align-items-center">
+                  <button class="sideMenuToggler">
+                    <svg
+                      width="31"
+                      height="23"
+                      viewbox="0 0 31 23"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M2.9165 4.5H28.4165C29.6594 4.5 30.6665 3.49292 30.6665 2.25C30.6665 1.00708 29.6594 0 28.4165 0H2.9165C1.67358 0 0.666504 1.00708 0.666504 2.25C0.666504 3.49292 1.67358 4.5 2.9165 4.5Z"
+                        fill="currentColor"
+                      ></path>
+                      <path
+                        d="M28.4165 9H2.9165C1.67358 9 0.666504 10.0071 0.666504 11.25C0.666504 12.4929 1.67358 13.5 28.4165 13.5C29.6594 13.5 30.6665 12.4929 30.6665 11.25C30.6665 10.0071 29.6594 9 28.4165 9Z"
+                        fill="currentColor"
+                      ></path>
+                      <path
+                        d="M28.4165 18H2.9165C1.67358 18 0.666504 19.0071 0.666504 20.25C0.666504 21.4929 1.67358 22.5 2.9165 22.5H28.4165C29.6594 22.5 30.6665 21.4929 30.6665 20.25C30.6665 19.0071 29.6594 18 28.4165 18Z"
+                        fill="currentColor"
+                      ></path>
+                    </svg>
+                  </button>
+                </div>
+                <button class="vs-menu-toggle style2 d-inline-block d-lg-none">
+                  <i class="fal fa-bars"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

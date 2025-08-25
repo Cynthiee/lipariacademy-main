@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+  <div class="vs-dashboard space space-extra-bottom bg-color6" data-bg-src="assets/img/service/service-bg.png">
+    <div class="container">
+      <div class="row">
+        <!-- Sidebar -->
+        <aside class="col-md-4 col-lg-3 vs-dashboard__sidebar mb-30">
+          <div class="vs-dashboard__card">
+            <h5 class="vs-dashboard__username">👋 Hello, John Doe</h5>
+            <ul class="nav flex-column nav-pills vs-dashboard__nav" id="accountTabs" role="tablist">
+              <li class="nav-item"><a class="nav-link active" data-bs-toggle="pill" href="#dashboard" role="tab">Dashboard</a></li>
+              <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#orders" role="tab">Orders</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#downloads" role="tab">Downloads</a></li>
+              <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#addresses" role="tab">Addresses</a></li>
+              <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#account-details" role="tab">Account Details</a></li>
+              <li class="nav-item"><a class="nav-link text-danger" href="#">Logout</a></li>
+            </ul>
+          </div>
+        </aside>
+        <!-- Content -->
+        <div class="col-md-8 col-lg-9 vs-dashboard__content">
+          <div class="tab-content">
+            <!-- Dashboard -->
+            <div class="tab-pane fade show active" id="dashboard" role="tabpanel">
+              <div class="vs-dashboard__card">
+                <h4 class="vs-dashboard__title">Dashboard</h4>
+                <p>From your account dashboard you can view your <strong>recent orders</strong>, manage your
+                  <strong>shipping and billing addresses</strong>, and <strong>edit your password and
+                                    account
+                                    details</strong>.
+                </p>
+              </div>
+            </div>
+            <!-- Orders -->
+            <div class="tab-pane fade" id="orders" role="tabpanel">
+              <div class="vs-dashboard__card">
+                <h4 class="vs-dashboard__title">Orders</h4>
+                <p>You have not placed any orders yet.</p>
+              </div>
+            </div>
+            <!-- Downloads -->
+            <div class="tab-pane fade" id="downloads" role="tabpanel">
+              <div class="vs-dashboard__card">
+                <h4 class="vs-dashboard__title">Downloads</h4>
+                <p>No downloads available yet.</p>
+              </div>
+            </div>
+            <!-- Addresses -->
+            <div class="tab-pane fade" id="addresses" role="tabpanel">
+              <div class="vs-dashboard__card">
+                <h4 class="vs-dashboard__title">Addresses</h4>
+                <p>The following addresses will be used on the checkout page by default.</p>
+              </div>
+            </div>
+            <!-- Account Details -->
+            <div class="tab-pane fade" id="account-details" role="tabpanel">
+              <div class="vs-dashboard__card">
+                <h4 class="vs-dashboard__title">Account Details</h4>
+                <form>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label">First name</label>
+                      <input type="text" class="form-control" value="John">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Last name</label>
+                      <input type="text" class="form-control" value="Doe">
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Email</label>
+                      <input type="email" class="form-control" value="john@example.com">
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Password</label>
+                      <input type="password" class="form-control" placeholder="••••••••">
+                    </div>
+                    <div class="col-12 text-end">
+                      <button class="btn vs-dashboard__btn">Save Changes</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock  %}

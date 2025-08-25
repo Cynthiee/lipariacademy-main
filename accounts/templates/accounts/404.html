@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+  <!-- Class -->
+  <section class="error-area space z-index-common">
+    <div class="container">
+      <div class="error-area__content">
+        <div class="error-area__header wow animate__fadeInUp mb-30" data-wow-delay="0.25s">
+          <h2 class="error-area__title">
+            <span></span>
+            error page
+            <span></span>
+          </h2>
+        </div>
+        <img class="mb-30" src="{% static "assets/img/404/error-image-1.png"%}" alt="error">
+        <h2 class="error-area__number wow animate__fadeInUp mb-30 text-capitalize" data-wow-delay="0.45s">
+          oops<span class="text-theme-color2">!</span> that
+          page can't be
+          found
+        </h2>
+        <a href="{% url "home" %}" class="vs-btn wow animate__fadeInUp" data-wow-delay="0.45s"><span class="vs-btn__border"></span>go back homepage</a>
+      </div>
+    </div>
+  </section>
+{% endblock  %}
